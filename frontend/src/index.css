@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-800 font-sans transition-colors duration-200;
+  }
+
+  html.dark body {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-forest-700 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-forest-600 focus:outline-none focus:ring-2 focus:ring-coastal-500 focus:ring-offset-2 dark:bg-coastal-600 dark:hover:bg-coastal-500 dark:focus:ring-offset-slate-900;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-sand-300 bg-white px-5 py-2.5 text-sm font-semibold text-forest-700 transition-all duration-200 hover:bg-forest-50 focus:outline-none focus:ring-2 focus:ring-coastal-600 focus:ring-offset-2 dark:border-slate-700 dark:bg-slate-800 dark:text-sky-300 dark:hover:bg-slate-700 dark:focus:ring-offset-slate-900;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-sand-200 bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover dark:border-slate-800 dark:bg-slate-900;
+  }
+
+  .input-surface {
+    @apply rounded-xl border border-sand-300 bg-white text-slate-800 placeholder-slate-400 focus:border-forest-600 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:placeholder-slate-400 dark:focus:border-coastal-500;
+  }
+}

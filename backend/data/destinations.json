@@ -1,0 +1,963 @@
+[
+  {
+    "id": "coorg",
+    "name": "Coorg (Kodagu)",
+    "city": "Madikeri",
+    "state": "Karnataka",
+    "category": "Nature",
+    "description": "Misty coffee plantations, lush Western Ghats valleys, cascading waterfalls, and serene Kodava hospitality.",
+    "image": "https://images.unsplash.com/photo-1596895111956-bf1cf0599ce5?auto=format&fit=crop&w=1000&q=80",
+    "lat": 12.4244,
+    "lng": 75.7382,
+    "rating": 4.8,
+    "reviewsCount": 3,
+    "bestSeason": "Oct – Mar",
+    "trending": true,
+    "highlights": [
+      "Arabica Coffee Estates",
+      "Abbey & Iruppu Falls",
+      "Raja's Seat Sunset",
+      "Kodava Cuisine"
+    ],
+    "nearbyAttractions": [
+      "attr-abbey-falls",
+      "attr-rajas-seat",
+      "attr-coorg-spice-kitchen",
+      "attr-golden-temple-bylakuppe"
+    ],
+    "nearbyHotels": [
+      "hotel-coorg-estate",
+      "hotel-coorg-meadows"
+    ],
+    "sampleWeather": {
+      "tempC": 21,
+      "feelsLikeC": 21,
+      "condition": "Misty & Pleasant",
+      "humidity": 78,
+      "windKmh": 11,
+      "seasonalNote": "Cool mornings with gentle hill mist; light jacket recommended."
+    }
+  },
+  {
+    "id": "mysuru",
+    "name": "Mysuru Royal Heritage",
+    "city": "Mysuru",
+    "state": "Karnataka",
+    "category": "Historical Places",
+    "description": "City of Palaces celebrated for the illuminated Mysuru Palace, Chamundi Hill temple, silk markets, and serene gardens.",
+    "image": "https://images.unsplash.com/photo-1600112356915-089abb8fc71a?auto=format&fit=crop&w=1000&q=80",
+    "lat": 12.2958,
+    "lng": 76.6394,
+    "rating": 4.8,
+    "reviewsCount": 2,
+    "bestSeason": "Sep – Feb",
+    "trending": true,
+    "highlights": [
+      "Mysuru Palace Illumination",
+      "Chamundi Hill",
+      "Brindavan Gardens",
+      "Devaraja Market"
+    ],
+    "nearbyAttractions": [
+      "attr-mysuru-palace-museum",
+      "attr-chamundi-temple",
+      "attr-devaraja-market"
+    ],
+    "nearbyHotels": [
+      "hotel-mysuru-grand",
+      "hotel-mysuru-garden"
+    ],
+    "sampleWeather": {
+      "tempC": 25,
+      "feelsLikeC": 26,
+      "condition": "Partly Cloudy",
+      "humidity": 62,
+      "windKmh": 12,
+      "seasonalNote": "Comfortable sightseeing weather across palaces and heritage streets."
+    }
+  },
+  {
+    "id": "hampi",
+    "name": "Hampi Heritage Ruins",
+    "city": "Hampi",
+    "state": "Karnataka",
+    "category": "Historical Places",
+    "description": "UNESCO World Heritage boulder-strewn landscape featuring Vijayanagara temples, stone chariots, and riverside sunsets.",
+    "image": "https://images.unsplash.com/photo-1600100397608-f010f423b971?auto=format&fit=crop&w=1000&q=80",
+    "lat": 15.335,
+    "lng": 76.46,
+    "rating": 4.9,
+    "reviewsCount": 2,
+    "bestSeason": "Nov – Feb",
+    "trending": true,
+    "highlights": [
+      "Vittala Stone Chariot",
+      "Virupaksha Temple",
+      "Matanga Hill Sunrise",
+      "Tungabhadra Coracle Ride"
+    ],
+    "nearbyAttractions": [
+      "attr-vittala-temple",
+      "attr-hampi-bazaar",
+      "attr-mango-tree-cafe"
+    ],
+    "nearbyHotels": [
+      "hotel-hampi-boulder",
+      "hotel-hampi-heritage"
+    ],
+    "sampleWeather": {
+      "tempC": 28,
+      "feelsLikeC": 29,
+      "condition": "Clear & Sunny",
+      "humidity": 44,
+      "windKmh": 14,
+      "seasonalNote": "Warm afternoons; start temple walks early morning or near sunset."
+    }
+  },
+  {
+    "id": "chikmagalur",
+    "name": "Chikmagalur Coffee Peaks",
+    "city": "Chikmagalur",
+    "state": "Karnataka",
+    "category": "Mountains",
+    "description": "Home to Karnataka's highest peak Mullayanagiri, sweeping shola ridges, misty coffee estates, and hidden forest waterfalls.",
+    "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=1000&q=80",
+    "lat": 13.3161,
+    "lng": 75.772,
+    "rating": 4.7,
+    "reviewsCount": 2,
+    "bestSeason": "Sep – Mar",
+    "trending": false,
+    "highlights": [
+      "Mullayanagiri Peak",
+      "Baba Budangiri",
+      "Hebbe Falls",
+      "Coffee Museum"
+    ],
+    "nearbyAttractions": [
+      "attr-hebbe-falls",
+      "attr-chikmagalur-coffee-museum"
+    ],
+    "nearbyHotels": [
+      "hotel-chikmagalur-peak",
+      "hotel-chikmagalur-homestay"
+    ],
+    "sampleWeather": {
+      "tempC": 20,
+      "feelsLikeC": 20,
+      "condition": "Breezy & Cool",
+      "humidity": 74,
+      "windKmh": 16,
+      "seasonalNote": "Crisp mountain breeze ideal for ridge treks and plantation tours."
+    }
+  },
+  {
+    "id": "gokarna",
+    "name": "Gokarna Cliff Beaches",
+    "city": "Gokarna",
+    "state": "Karnataka",
+    "category": "Beaches",
+    "description": "Scenic coastal temple town famed for Om Beach, Kudle Beach cliff trails, Mirjan Fort, and laid-back Arabian Sea sunsets.",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80",
+    "lat": 14.5479,
+    "lng": 74.3188,
+    "rating": 4.8,
+    "reviewsCount": 2,
+    "bestSeason": "Oct – Mar",
+    "trending": true,
+    "highlights": [
+      "Om Beach Cliff Walk",
+      "Kudle Beach Sunset",
+      "Mahabaleshwar Temple",
+      "Mirjan Fort"
+    ],
+    "nearbyAttractions": [
+      "attr-om-beach-gokarna",
+      "attr-gokarna-mahabaleshwar",
+      "attr-namaste-cafe-gokarna"
+    ],
+    "nearbyHotels": [
+      "hotel-gokarna-cliff",
+      "hotel-gokarna-cove"
+    ],
+    "sampleWeather": {
+      "tempC": 28,
+      "feelsLikeC": 30,
+      "condition": "Sunny Sea Breeze",
+      "humidity": 71,
+      "windKmh": 15,
+      "seasonalNote": "Warm coastal sunshine; evening beach trails are breezy and pleasant."
+    }
+  },
+  {
+    "id": "badami",
+    "name": "Badami Cave Temples",
+    "city": "Badami",
+    "state": "Karnataka",
+    "category": "Historical Places",
+    "description": "6th-century Chalukya capital carved into glowing red sandstone cliffs overlooking emerald Agastya Lake, Pattadakal, and Aihole.",
+    "image": "https://images.unsplash.com/photo-1600100397608-f010f423b971?auto=format&fit=crop&w=1000&q=80",
+    "lat": 15.9189,
+    "lng": 75.6768,
+    "rating": 4.8,
+    "reviewsCount": 1,
+    "bestSeason": "Oct – Feb",
+    "trending": false,
+    "highlights": [
+      "Red Sandstone Cave Temples",
+      "Agastya Lake Ghats",
+      "Bhutanatha Temple",
+      "Pattadakal UNESCO Group"
+    ],
+    "nearbyAttractions": [
+      "attr-badami-caves",
+      "attr-agastya-bhutanatha",
+      "attr-badami-museum"
+    ],
+    "nearbyHotels": [
+      "hotel-badami-sandstone",
+      "hotel-badami-heritage"
+    ],
+    "sampleWeather": {
+      "tempC": 27,
+      "feelsLikeC": 28,
+      "condition": "Warm & Clear",
+      "humidity": 46,
+      "windKmh": 13,
+      "seasonalNote": "Dry Deccan climate; explore sandstone cliff carvings before noon."
+    }
+  },
+  {
+    "id": "kabini",
+    "name": "Kabini Nagarhole Reserve",
+    "city": "HD Kote",
+    "state": "Karnataka",
+    "category": "Wildlife",
+    "description": "Premier Southern wildlife sanctuary along the Kabini backwaters celebrated for black panthers, tigers, and elephant herds.",
+    "image": "https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1000&q=80",
+    "lat": 11.9336,
+    "lng": 76.3458,
+    "rating": 4.9,
+    "reviewsCount": 1,
+    "bestSeason": "Oct – May",
+    "trending": true,
+    "highlights": [
+      "Kabini Boat Safari",
+      "Nagarhole Jeep Safari",
+      "Backwater Elephant Sightings",
+      "Coracle Ride"
+    ],
+    "nearbyAttractions": [
+      "attr-kabini-backwaters",
+      "attr-nagarhole-safari-gate"
+    ],
+    "nearbyHotels": [
+      "hotel-kabini-riverlodge",
+      "hotel-kabini-camp"
+    ],
+    "sampleWeather": {
+      "tempC": 24,
+      "feelsLikeC": 24,
+      "condition": "Forest Mist & Mild",
+      "humidity": 69,
+      "windKmh": 10,
+      "seasonalNote": "Cool dawn river safaris with crisp forest canopy air."
+    }
+  },
+  {
+    "id": "jog-falls",
+    "name": "Jog Falls & Sharavathi",
+    "city": "Sagara",
+    "state": "Karnataka",
+    "category": "Nature",
+    "description": "India's iconic four-cascade plunge waterfall—Raja, Roarer, Rocket, and Rani—surrounded by lush Malnad rainforests.",
+    "image": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1000&q=80",
+    "lat": 14.2294,
+    "lng": 74.8126,
+    "rating": 4.8,
+    "reviewsCount": 1,
+    "bestSeason": "Jul – Jan",
+    "trending": false,
+    "highlights": [
+      "Jog Falls Viewpoint",
+      "Linganamakki Dam",
+      "Honnemaradu Backwaters",
+      "Sharavathi Valley Trek"
+    ],
+    "nearbyAttractions": [
+      "attr-jog-falls-viewpoint",
+      "attr-honnemaradu-island"
+    ],
+    "nearbyHotels": [
+      "hotel-jog-sharavathi",
+      "hotel-jog-malnad"
+    ],
+    "sampleWeather": {
+      "tempC": 22,
+      "feelsLikeC": 23,
+      "condition": "Misty Valley Breeze",
+      "humidity": 82,
+      "windKmh": 14,
+      "seasonalNote": "Lush mist rises from the gorge; pack non-slip walking shoes."
+    }
+  },
+  {
+    "id": "udupi",
+    "name": "Udupi & Malpe Coast",
+    "city": "Udupi",
+    "state": "Karnataka",
+    "category": "Temples",
+    "description": "Sacred coastal town blending the historic Sri Krishna Matha, golden Malpe Beach, St. Mary's Island basalt cliffs, and iconic Udupi cuisine.",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+    "lat": 13.3409,
+    "lng": 74.7421,
+    "rating": 4.7,
+    "reviewsCount": 1,
+    "bestSeason": "Oct – Mar",
+    "trending": false,
+    "highlights": [
+      "Sri Krishna Matha",
+      "Malpe Beach & Sea Walk",
+      "St. Mary's Island Ferry",
+      "Kapu Lighthouse"
+    ],
+    "nearbyAttractions": [
+      "attr-udupi-krishna-temple",
+      "attr-malpe-beach-park",
+      "attr-woodlands-udupi"
+    ],
+    "nearbyHotels": [
+      "hotel-udupi-paradise",
+      "hotel-udupi-malpe"
+    ],
+    "sampleWeather": {
+      "tempC": 28,
+      "feelsLikeC": 31,
+      "condition": "Sunny Coastal Breeze",
+      "humidity": 74,
+      "windKmh": 15,
+      "seasonalNote": "Warm coastal weather; ferry trips to St. Mary's Island run best before noon."
+    }
+  },
+  {
+    "id": "nandi-hills",
+    "name": "Nandi Hills Sunrise Ridge",
+    "city": "Chikkaballapur",
+    "state": "Karnataka",
+    "category": "Mountains",
+    "description": "Historic hill fortress above a sea of clouds just 60 km from Bengaluru, prized for cycling trails, Tipu's Drop, and heritage temples.",
+    "image": "https://images.unsplash.com/photo-1575986767340-5d17ae767ab0?auto=format&fit=crop&w=1000&q=80",
+    "lat": 13.3702,
+    "lng": 77.6835,
+    "rating": 4.6,
+    "reviewsCount": 1,
+    "bestSeason": "Sep – Feb",
+    "trending": false,
+    "highlights": [
+      "Cloud-Sea Sunrise View",
+      "Tipu's Drop Cliff",
+      "Bhoga Nandeeshwara Temple",
+      "Vineyard Tasting"
+    ],
+    "nearbyAttractions": [
+      "attr-bhoga-nandeeshwara",
+      "attr-tipus-drop-park"
+    ],
+    "nearbyHotels": [
+      "hotel-nandi-crest"
+    ],
+    "sampleWeather": {
+      "tempC": 19,
+      "feelsLikeC": 18,
+      "condition": "Cool & Breezy",
+      "humidity": 72,
+      "windKmh": 18,
+      "seasonalNote": "Brisk early-morning winds atop the hill; light windbreaker advised."
+    }
+  },
+  {
+    "id": "ooty",
+    "name": "Ooty Nilgiri Hills",
+    "city": "Udhagamandalam",
+    "state": "Tamil Nadu",
+    "category": "Nature",
+    "description": "Queen of the Nilgiris offering heritage mountain rail rides, sprawling botanical gardens, eucalyptus forests, and misty lakes.",
+    "image": "https://images.unsplash.com/photo-1575986767340-5d17ae767ab0?auto=format&fit=crop&w=1000&q=80",
+    "lat": 11.4102,
+    "lng": 76.695,
+    "rating": 4.7,
+    "reviewsCount": 2,
+    "bestSeason": "Oct – Jun",
+    "trending": true,
+    "highlights": [
+      "Nilgiri Mountain Railway",
+      "Government Botanical Garden",
+      "Doddabetta Peak",
+      "Ooty Lake"
+    ],
+    "nearbyAttractions": [
+      "attr-botanical-ooty",
+      "attr-ooty-tea-museum",
+      "attr-ooty-chocolate-street"
+    ],
+    "nearbyHotels": [
+      "hotel-ooty-fern"
+    ],
+    "sampleWeather": {
+      "tempC": 17,
+      "feelsLikeC": 16,
+      "condition": "Crisp & Misty",
+      "humidity": 80,
+      "windKmh": 10,
+      "seasonalNote": "Chilly evenings; carry warm layers for viewpoints."
+    }
+  },
+  {
+    "id": "madurai",
+    "name": "Madurai Temple City",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "category": "Temples",
+    "description": "Ancient cultural capital anchored by the towering sculpted gopurams of Meenakshi Amman Temple and vibrant spice lanes.",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+    "lat": 9.9252,
+    "lng": 78.1198,
+    "rating": 4.8,
+    "reviewsCount": 2,
+    "bestSeason": "Oct – Mar",
+    "trending": false,
+    "highlights": [
+      "Meenakshi Amman Temple",
+      "Thirumalai Nayakkar Palace",
+      "Gandhi Memorial Museum",
+      "Jigarthanda Street Food"
+    ],
+    "nearbyAttractions": [
+      "attr-meenakshi-temple",
+      "attr-madurai-gandhi-museum",
+      "attr-madurai-mess"
+    ],
+    "nearbyHotels": [
+      "hotel-madurai-courtyard"
+    ],
+    "sampleWeather": {
+      "tempC": 30,
+      "feelsLikeC": 32,
+      "condition": "Warm & Clear",
+      "humidity": 56,
+      "windKmh": 11,
+      "seasonalNote": "Bright mornings; evening temple courtyards are breezy and lively."
+    }
+  },
+  {
+    "id": "kodaikanal",
+    "name": "Kodaikanal Misty Lakes",
+    "city": "Kodaikanal",
+    "state": "Tamil Nadu",
+    "category": "Nature",
+    "description": "Serene Palani Hills retreat famous for star-shaped Kodai Lake, Coaker's Walk cliff paths, and shola pine forests.",
+    "image": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=1000&q=80",
+    "lat": 10.2381,
+    "lng": 77.4892,
+    "rating": 4.7,
+    "reviewsCount": 1,
+    "bestSeason": "Sep – May",
+    "trending": false,
+    "highlights": [
+      "Kodai Lake Boating",
+      "Coaker's Walk",
+      "Pillar Rocks",
+      "Pine Forest Trail"
+    ],
+    "nearbyAttractions": [
+      "attr-kodai-lake-park",
+      "attr-silver-cascade-falls"
+    ],
+    "nearbyHotels": [
+      "hotel-kodaikanal-lakeview"
+    ],
+    "sampleWeather": {
+      "tempC": 16,
+      "feelsLikeC": 15,
+      "condition": "Cool Cloud Mist",
+      "humidity": 84,
+      "windKmh": 10,
+      "seasonalNote": "Drifting afternoon mist across the valley; pack a cozy sweater."
+    }
+  },
+  {
+    "id": "munnar",
+    "name": "Munnar Tea Hills",
+    "city": "Munnar",
+    "state": "Kerala",
+    "category": "Mountains",
+    "description": "Rolling emerald tea gardens, cool mountain mist, Eravikulam wildlife sanctuary, and winding scenic viewpoints.",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1000&q=80",
+    "lat": 10.0889,
+    "lng": 77.0595,
+    "rating": 4.8,
+    "reviewsCount": 2,
+    "bestSeason": "Sep – Mar",
+    "trending": true,
+    "highlights": [
+      "Kolukkumalai Sunrise",
+      "Eravikulam National Park",
+      "Attukad Waterfalls",
+      "Tea Tasting Museum"
+    ],
+    "nearbyAttractions": [
+      "attr-attukad-falls",
+      "attr-munnar-tea-museum",
+      "attr-saravana-munnar"
+    ],
+    "nearbyHotels": [
+      "hotel-munnar-ridge",
+      "hotel-munnar-mist"
+    ],
+    "sampleWeather": {
+      "tempC": 18,
+      "feelsLikeC": 18,
+      "condition": "Cool & Misty",
+      "humidity": 82,
+      "windKmh": 13,
+      "seasonalNote": "Refreshing cloud cover over high-altitude tea slopes."
+    }
+  },
+  {
+    "id": "alleppey",
+    "name": "Alleppey Backwaters",
+    "city": "Alappuzha",
+    "state": "Kerala",
+    "category": "Nature",
+    "description": "Tranquil palm-lined canals, traditional kettuvallam houseboats, Vembanad Lake sunsets, and coastal village life.",
+    "image": "https://images.unsplash.com/photo-1593693411515-c20261bcad6e?auto=format&fit=crop&w=1000&q=80",
+    "lat": 9.4981,
+    "lng": 76.3388,
+    "rating": 4.8,
+    "reviewsCount": 1,
+    "bestSeason": "Nov – Feb",
+    "trending": true,
+    "highlights": [
+      "Backwater Houseboat Cruise",
+      "Vembanad Lake",
+      "Marari Beach Sunset",
+      "Kerala Sadya Dining"
+    ],
+    "nearbyAttractions": [
+      "attr-alleppey-lighthouse-museum",
+      "attr-alleppey-toddy-kitchen"
+    ],
+    "nearbyHotels": [
+      "hotel-alleppey-lagoon"
+    ],
+    "sampleWeather": {
+      "tempC": 28,
+      "feelsLikeC": 30,
+      "condition": "Warm Tropical Breeze",
+      "humidity": 76,
+      "windKmh": 13,
+      "seasonalNote": "Gentle lagoon breezes; mornings and sunset cruises are brightest."
+    }
+  },
+  {
+    "id": "thekkady",
+    "name": "Thekkady Periyar Wildlife",
+    "city": "Thekkady",
+    "state": "Kerala",
+    "category": "Wildlife",
+    "description": "Biodiverse Cardamom Hills reserve famed for Periyar Lake boat safaris, spice plantations, and wild elephant sightings.",
+    "image": "https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1000&q=80",
+    "lat": 9.6031,
+    "lng": 77.1615,
+    "rating": 4.7,
+    "reviewsCount": 1,
+    "bestSeason": "Oct – Apr",
+    "trending": false,
+    "highlights": [
+      "Periyar Lake Boat Safari",
+      "Spice Garden Walk",
+      "Bamboo Rafting",
+      "Kalaripayattu Cultural Show"
+    ],
+    "nearbyAttractions": [
+      "attr-periyar-sanctuary-park",
+      "attr-kumily-spice-market"
+    ],
+    "nearbyHotels": [
+      "hotel-thekkady-canopy"
+    ],
+    "sampleWeather": {
+      "tempC": 23,
+      "feelsLikeC": 24,
+      "condition": "Tropical Forest Breeze",
+      "humidity": 76,
+      "windKmh": 9,
+      "seasonalNote": "Humid forest canopy; early morning safaris offer crisp air."
+    }
+  },
+  {
+    "id": "goa-beaches",
+    "name": "South Goa Coastline",
+    "city": "Palolem",
+    "state": "Goa",
+    "category": "Beaches",
+    "description": "Golden crescent beaches, palm-fringed coves, laid-back coastal cafes, and vibrant sunset kayaking experiences.",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80",
+    "lat": 15.01,
+    "lng": 74.0232,
+    "rating": 4.7,
+    "reviewsCount": 2,
+    "bestSeason": "Nov – Feb",
+    "trending": true,
+    "highlights": [
+      "Palolem Crescent Bay",
+      "Butterfly Beach Kayaking",
+      "Cabo de Rama Fort",
+      "Konkani Seafood Shacks"
+    ],
+    "nearbyAttractions": [
+      "attr-dudhsagar-falls",
+      "attr-palolem-shack",
+      "attr-anjuna-flea-market"
+    ],
+    "nearbyHotels": [
+      "hotel-goa-cove",
+      "hotel-goa-dunes"
+    ],
+    "sampleWeather": {
+      "tempC": 29,
+      "feelsLikeC": 31,
+      "condition": "Sunny Coastal Breeze",
+      "humidity": 68,
+      "windKmh": 15,
+      "seasonalNote": "Warm sea breeze with clear skies; sunscreen recommended."
+    }
+  },
+  {
+    "id": "pondicherry",
+    "name": "Pondicherry French Coast",
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "category": "Beaches",
+    "description": "Mustard-walled French Quarter boulevards, Bay of Bengal promenade walks, serene beaches, and artisan seaside cafes.",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+    "lat": 11.9416,
+    "lng": 79.8083,
+    "rating": 4.7,
+    "reviewsCount": 1,
+    "bestSeason": "Oct – Mar",
+    "trending": false,
+    "highlights": [
+      "Promenade Rock Beach",
+      "White Town Boulevards",
+      "Paradise Beach Ferry",
+      "Franco-Tamil Cafes"
+    ],
+    "nearbyAttractions": [
+      "attr-pondicherry-museum",
+      "attr-white-town-cafe"
+    ],
+    "nearbyHotels": [
+      "hotel-pondicherry-colonial"
+    ],
+    "sampleWeather": {
+      "tempC": 28,
+      "feelsLikeC": 30,
+      "condition": "Coastal Sunshine",
+      "humidity": 70,
+      "windKmh": 16,
+      "seasonalNote": "Refreshing sea breeze along Promenade Beach in the evenings."
+    }
+  },
+  {
+    "id": "jaipur",
+    "name": "Jaipur Royal City",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "category": "Historical Places",
+    "description": "Iconic Amber Fort, Hawa Mahal, colourful bazaars, and regal Rajput architecture steeped in heritage.",
+    "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1000&q=80",
+    "lat": 26.9124,
+    "lng": 75.7873,
+    "rating": 4.7,
+    "reviewsCount": 2,
+    "bestSeason": "Oct – Mar",
+    "trending": true,
+    "highlights": [
+      "Amber Fort",
+      "Hawa Mahal",
+      "City Palace Museum",
+      "Johari Heritage Bazaar"
+    ],
+    "nearbyAttractions": [
+      "attr-johari-bazaar",
+      "attr-albert-hall-museum",
+      "attr-chokhi-dhani-dining"
+    ],
+    "nearbyHotels": [
+      "hotel-jaipur-haveli",
+      "hotel-jaipur-palace"
+    ],
+    "sampleWeather": {
+      "tempC": 26,
+      "feelsLikeC": 26,
+      "condition": "Dry & Sunny",
+      "humidity": 38,
+      "windKmh": 12,
+      "seasonalNote": "Dry desert sunshine by day and pleasant cool evenings."
+    }
+  },
+  {
+    "id": "udaipur",
+    "name": "Udaipur City of Lakes",
+    "city": "Udaipur",
+    "state": "Rajasthan",
+    "category": "Historical Places",
+    "description": "Romantic marble palaces reflected in Lake Pichola, Aravalli sunset viewpoints, and rooftop courtyard dining.",
+    "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1000&q=80",
+    "lat": 24.5854,
+    "lng": 73.7125,
+    "rating": 4.9,
+    "reviewsCount": 1,
+    "bestSeason": "Sep – Mar",
+    "trending": true,
+    "highlights": [
+      "Lake Pichola Boat Ride",
+      "City Palace Complex",
+      "Sajjangarh Monsoon Palace",
+      "Bagore Ki Haveli"
+    ],
+    "nearbyAttractions": [
+      "attr-udaipur-city-palace",
+      "attr-udaipur-lakeside-dining"
+    ],
+    "nearbyHotels": [
+      "hotel-udaipur-lakefront"
+    ],
+    "sampleWeather": {
+      "tempC": 25,
+      "feelsLikeC": 25,
+      "condition": "Clear Lakeside Sky",
+      "humidity": 42,
+      "windKmh": 10,
+      "seasonalNote": "Pleasant lakeside evenings ideal for heritage walks and boat rides."
+    }
+  },
+  {
+    "id": "ranthambore",
+    "name": "Ranthambore Tiger Reserve",
+    "city": "Sawai Madhopur",
+    "state": "Rajasthan",
+    "category": "Wildlife",
+    "description": "Dramatic Aravalli cliffs, historic 10th-century fortress lakes, and India's premier Royal Bengal Tiger safari zones.",
+    "image": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=1000&q=80",
+    "lat": 26.0173,
+    "lng": 76.5026,
+    "rating": 4.8,
+    "reviewsCount": 1,
+    "bestSeason": "Oct – Jun",
+    "trending": false,
+    "highlights": [
+      "Jeep & Canter Tiger Safari",
+      "Ranthambore Fort",
+      "Padam Talao Lakes",
+      "Birdwatching"
+    ],
+    "nearbyAttractions": [
+      "attr-ranthambore-park",
+      "attr-trinetra-ganesh-temple"
+    ],
+    "nearbyHotels": [
+      "hotel-ranthambore-camp"
+    ],
+    "sampleWeather": {
+      "tempC": 27,
+      "feelsLikeC": 27,
+      "condition": "Clear & Crisp",
+      "humidity": 35,
+      "windKmh": 11,
+      "seasonalNote": "Chilly open-jeep mornings; bring a windproof layer."
+    }
+  },
+  {
+    "id": "manali",
+    "name": "Manali Alpine Valley",
+    "city": "Manali",
+    "state": "Himachal Pradesh",
+    "category": "Adventure",
+    "description": "Snow-dusted Himalayan peaks, Solang Valley paragliding, pine forests, and riverside mountain cafes.",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1000&q=80",
+    "lat": 32.2432,
+    "lng": 77.1892,
+    "rating": 4.8,
+    "reviewsCount": 2,
+    "bestSeason": "Mar – Jun",
+    "trending": false,
+    "highlights": [
+      "Solang Valley Paragliding",
+      "Hadimba Devi Temple",
+      "Old Manali Cafes",
+      "Atal Tunnel Drive"
+    ],
+    "nearbyAttractions": [
+      "attr-hadimba-temple",
+      "attr-jogini-falls",
+      "attr-old-manali-cafe"
+    ],
+    "nearbyHotels": [
+      "hotel-manali-pine",
+      "hotel-manali-riverside"
+    ],
+    "sampleWeather": {
+      "tempC": 12,
+      "feelsLikeC": 10,
+      "condition": "Crisp Alpine Air",
+      "humidity": 55,
+      "windKmh": 14,
+      "seasonalNote": "Cold nights near snowline; thermal wear advised."
+    }
+  },
+  {
+    "id": "rishikesh",
+    "name": "Rishikesh River Valley",
+    "city": "Rishikesh",
+    "state": "Uttarakhand",
+    "category": "Adventure",
+    "description": "Himalayan foothills hub for turquoise Ganga white-water rafting, suspension bridges, evening Ganga Aarti, and riverside retreats.",
+    "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=1000&q=80",
+    "lat": 30.0869,
+    "lng": 78.2676,
+    "rating": 4.8,
+    "reviewsCount": 1,
+    "bestSeason": "Sep – May",
+    "trending": true,
+    "highlights": [
+      "Ganga White-Water Rafting",
+      "Triveni Ghat Aarti",
+      "Neer Garh Waterfall",
+      "Lakshman Jhula Cafes"
+    ],
+    "nearbyAttractions": [
+      "attr-neer-garh-falls",
+      "attr-triveni-ghat-temple"
+    ],
+    "nearbyHotels": [
+      "hotel-rishikesh-ganga"
+    ],
+    "sampleWeather": {
+      "tempC": 22,
+      "feelsLikeC": 22,
+      "condition": "Fresh Himalayan Breeze",
+      "humidity": 58,
+      "windKmh": 11,
+      "seasonalNote": "Pleasant sunny afternoons by the river with cool foothill nights."
+    }
+  },
+  {
+    "id": "varanasi",
+    "name": "Varanasi Sacred Ghats",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "category": "Temples",
+    "description": "Timeless riverside city of stone ghats, sunrise Ganga boat rides, Kashi Vishwanath Corridor, and Banarasi silk heritage.",
+    "image": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1000&q=80",
+    "lat": 25.3176,
+    "lng": 82.9739,
+    "rating": 4.8,
+    "reviewsCount": 1,
+    "bestSeason": "Oct – Mar",
+    "trending": false,
+    "highlights": [
+      "Dashashwamedh Ganga Aarti",
+      "Kashi Vishwanath Temple",
+      "Sunrise Boat Ride",
+      "Sarnath Museum"
+    ],
+    "nearbyAttractions": [
+      "attr-kashi-vishwanath",
+      "attr-varanasi-silk-market"
+    ],
+    "nearbyHotels": [
+      "hotel-varanasi-ghat"
+    ],
+    "sampleWeather": {
+      "tempC": 24,
+      "feelsLikeC": 24,
+      "condition": "Clear & Calm",
+      "humidity": 54,
+      "windKmh": 9,
+      "seasonalNote": "Misty river sunrises; mild and sunny throughout midday."
+    }
+  },
+  {
+    "id": "darjeeling",
+    "name": "Darjeeling Himalayan Ridge",
+    "city": "Darjeeling",
+    "state": "West Bengal",
+    "category": "Mountains",
+    "description": "Iconic Himalayan hill town renowned for Tiger Hill Kanchenjunga sunrises, heritage Toy Train rides, and aromatic first-flush teas.",
+    "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1000&q=80",
+    "lat": 27.041,
+    "lng": 88.2663,
+    "rating": 4.8,
+    "reviewsCount": 1,
+    "bestSeason": "Mar – May, Oct – Dec",
+    "trending": true,
+    "highlights": [
+      "Tiger Hill Sunrise",
+      "Darjeeling Himalayan Railway",
+      "Happy Valley Tea Estate",
+      "Mall Road"
+    ],
+    "nearbyAttractions": [
+      "attr-darjeeling-zoo-park",
+      "attr-darjeeling-bakery"
+    ],
+    "nearbyHotels": [
+      "hotel-darjeeling-summit"
+    ],
+    "sampleWeather": {
+      "tempC": 14,
+      "feelsLikeC": 12,
+      "condition": "Cool Mountain Mist",
+      "humidity": 79,
+      "windKmh": 12,
+      "seasonalNote": "Crisp high-altitude mornings; pack a warm jacket for Tiger Hill."
+    }
+  },
+  {
+    "id": "kaziranga",
+    "name": "Kaziranga Wildlife Park",
+    "city": "Kohora",
+    "state": "Assam",
+    "category": "Wildlife",
+    "description": "UNESCO World Heritage Brahmaputra floodplains harbouring the world's largest population of greater one-horned rhinoceroses.",
+    "image": "https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1000&q=80",
+    "lat": 26.5775,
+    "lng": 93.1711,
+    "rating": 4.9,
+    "reviewsCount": 1,
+    "bestSeason": "Nov – Apr",
+    "trending": false,
+    "highlights": [
+      "Central Range Jeep Safari",
+      "One-Horned Rhino Sighting",
+      "Orchid Biodiversity Park",
+      "Assamese Tea Estates"
+    ],
+    "nearbyAttractions": [
+      "attr-kaziranga-orchid-park"
+    ],
+    "nearbyHotels": [
+      "hotel-kaziranga-wildgrass"
+    ],
+    "sampleWeather": {
+      "tempC": 23,
+      "feelsLikeC": 23,
+      "condition": "Clear Valley Morning",
+      "humidity": 68,
+      "windKmh": 8,
+      "seasonalNote": "Cool misty dawn safaris followed by sunny dry-grassland afternoons."
+    }
+  }
+]

@@ -1,0 +1,233 @@
+[
+  {
+    "id": "rev-101",
+    "targetType": "destination",
+    "targetId": "coorg",
+    "targetName": "Coorg (Kodagu)",
+    "reviewerName": "Ananya Rao",
+    "rating": 5,
+    "title": "Misty mornings & unforgettable coffee walks",
+    "comment": "Waking up to birdsong in Madikeri and visiting Abbey Falls before 9 AM was magical. Local Kodava food is a must-try!",
+    "date": "2026-10-18"
+  },
+  {
+    "id": "rev-102",
+    "targetType": "destination",
+    "targetId": "coorg",
+    "targetName": "Coorg (Kodagu)",
+    "reviewerName": "Karthik Menon",
+    "rating": 5,
+    "title": "Lush greenery everywhere",
+    "comment": "Spent three relaxed days exploring Raja's Seat and Namdroling Monastery. Roads around Madikeri were smooth.",
+    "date": "2026-10-29"
+  },
+  {
+    "id": "rev-103",
+    "targetType": "destination",
+    "targetId": "coorg",
+    "targetName": "Coorg (Kodagu)",
+    "reviewerName": "Priya Nair",
+    "rating": 4,
+    "title": "Great weekend getaway",
+    "comment": "Cool weather even in early autumn. Weekends get slightly busy near waterfalls, so start early.",
+    "date": "2026-11-05"
+  },
+  {
+    "id": "rev-104",
+    "targetType": "destination",
+    "targetId": "hampi",
+    "targetName": "Hampi Heritage Ruins",
+    "reviewerName": "Vikram Deshmukh",
+    "rating": 5,
+    "title": "Unreal stone architecture",
+    "comment": "Cycling between Vittala Temple and the riverside bazaar at sunrise felt like stepping back 500 years.",
+    "date": "2026-10-12"
+  },
+  {
+    "id": "rev-105",
+    "targetType": "destination",
+    "targetId": "hampi",
+    "targetName": "Hampi Heritage Ruins",
+    "reviewerName": "Meera Krishnan",
+    "rating": 5,
+    "title": "Must-visit UNESCO site",
+    "comment": "Hire a local guide at the Stone Chariot—the acoustic pillars and Vijayanagara stories bring the ruins alive.",
+    "date": "2026-11-02"
+  },
+  {
+    "id": "rev-106",
+    "targetType": "destination",
+    "targetId": "gokarna",
+    "targetName": "Gokarna Cliff Beaches",
+    "reviewerName": "Shreya Hegde",
+    "rating": 5,
+    "title": "Breathtaking cliff trail from Kudle to Om Beach",
+    "comment": "Walking the coastal ridge at sunset with sea breeze and staying right near Kudle cove was unforgettable.",
+    "date": "2026-11-15"
+  },
+  {
+    "id": "rev-107",
+    "targetType": "destination",
+    "targetId": "badami",
+    "targetName": "Badami Cave Temples",
+    "reviewerName": "Harish Kulkarni",
+    "rating": 5,
+    "title": "Glowing red cliffs above Agastya Lake",
+    "comment": "Badami Caves and Bhutanatha Temple in morning sunlight are a photographer's dream. Combine with Pattadakal!",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "rev-108",
+    "targetType": "destination",
+    "targetId": "kabini",
+    "targetName": "Kabini Nagarhole Reserve",
+    "reviewerName": "Nandini Gowda",
+    "rating": 5,
+    "title": "Spotted a leopard & elephant herds by the backwaters",
+    "comment": "Both the afternoon jeep drive and morning boat safari were smoothly organized right from Karapura.",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "rev-109",
+    "targetType": "destination",
+    "targetId": "jog-falls",
+    "targetName": "Jog Falls & Sharavathi",
+    "reviewerName": "Pranav Bhat",
+    "rating": 5,
+    "title": "Thundering cascades in Malnad mist",
+    "comment": "Raja and Roarer falls looked majestic after the rains, and Honnemaradu kayaking nearby was peaceful.",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "rev-110",
+    "targetType": "destination",
+    "targetId": "udupi",
+    "targetName": "Udupi & Malpe Coast",
+    "reviewerName": "Deepak Kamath",
+    "rating": 5,
+    "title": "Temple heritage, St. Mary's Island & authentic food",
+    "comment": "Morning darshan at Krishna Matha, lunch at Mitra Samaj, and sunset ferry from Malpe Beach made an ideal trip.",
+    "date": "2026-11-21"
+  },
+  {
+    "id": "rev-111",
+    "targetType": "destination",
+    "targetId": "munnar",
+    "targetName": "Munnar Tea Hills",
+    "reviewerName": "Siddharth Verma",
+    "rating": 5,
+    "title": "Emerald tea slopes for miles",
+    "comment": "The mist rolling over Chinnakanal tea estates and fresh cardamom tea at Tata Tea Museum were highlights.",
+    "date": "2026-10-21"
+  },
+  {
+    "id": "rev-112",
+    "targetType": "destination",
+    "targetId": "goa-beaches",
+    "targetName": "South Goa Coastline",
+    "reviewerName": "Neha Kapoor",
+    "rating": 5,
+    "title": "Peaceful golden crescent bay",
+    "comment": "Palolem is calm, clean, and ideal for morning kayaking. Way quieter than the northern party beaches.",
+    "date": "2026-11-10"
+  },
+  {
+    "id": "rev-113",
+    "targetType": "destination",
+    "targetId": "jaipur",
+    "targetName": "Jaipur Royal City",
+    "reviewerName": "Rohan Sharma",
+    "rating": 5,
+    "title": "Vibrant heritage & street food",
+    "comment": "Albert Hall lit up at night and shopping in Johari Bazaar made our family trip memorable.",
+    "date": "2026-11-08"
+  },
+  {
+    "id": "rev-114",
+    "targetType": "destination",
+    "targetId": "manali",
+    "targetName": "Manali Alpine Valley",
+    "reviewerName": "Aditi Joshi",
+    "rating": 5,
+    "title": "Crisp mountain air & cedar trails",
+    "comment": "The hike up to Jogini Waterfall and dinner in Old Manali were effortless to plan.",
+    "date": "2026-10-25"
+  },
+  {
+    "id": "rev-115",
+    "targetType": "hotel",
+    "targetId": "hotel-coorg-estate",
+    "targetName": "Evolve Mist Estate Resort",
+    "reviewerName": "Sneha Kulkarni",
+    "rating": 5,
+    "title": "Impeccable hospitality in the coffee hills",
+    "comment": "Spotless cottages, heated pool overlooking the valley, and an informative estate walk included.",
+    "date": "2026-11-01"
+  },
+  {
+    "id": "rev-116",
+    "targetType": "hotel",
+    "targetId": "hotel-munnar-ridge",
+    "targetName": "Tea Valley Ridge Retreat",
+    "reviewerName": "Arjun Pillai",
+    "rating": 5,
+    "title": "Waking up above the clouds",
+    "comment": "The balcony view over the tea plantation at 6 AM is worth every rupee. Warm staff and tasty breakfast.",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "rev-117",
+    "targetType": "hotel",
+    "targetId": "hotel-jaipur-haveli",
+    "targetName": "Saffron Courtyard Haveli",
+    "reviewerName": "Divya Agarwal",
+    "rating": 5,
+    "title": "Charming courtyard architecture",
+    "comment": "Quiet oasis in Bani Park yet just 15 minutes from Hawa Mahal and Johari Bazaar.",
+    "date": "2026-11-14"
+  },
+  {
+    "id": "rev-118",
+    "targetType": "destination",
+    "targetId": "alleppey",
+    "targetName": "Alleppey Backwaters",
+    "reviewerName": "Nikhil Varma",
+    "rating": 5,
+    "title": "Gliding through coconut-lined canals",
+    "comment": "The sunset cruise on Vembanad Lake and fresh Karimeen fish lunch onboard were unforgettable.",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "rev-119",
+    "targetType": "destination",
+    "targetId": "udaipur",
+    "targetName": "Udaipur City of Lakes",
+    "reviewerName": "Kavya Singhania",
+    "rating": 5,
+    "title": "Pure lakeside magic at dusk",
+    "comment": "Viewing City Palace illuminated across Lake Pichola from Ambrai Ghat was the highlight of Rajasthan.",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "rev-120",
+    "targetType": "destination",
+    "targetId": "rishikesh",
+    "targetName": "Rishikesh River Valley",
+    "reviewerName": "Devansh Bhat",
+    "rating": 5,
+    "title": "Thrilling rapids & peaceful evenings",
+    "comment": "Morning Grade-III Ganga rafting followed by calm Ganga Aarti at Triveni Ghat made an ideal balance.",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "rev-121",
+    "targetType": "destination",
+    "targetId": "darjeeling",
+    "targetName": "Darjeeling Himalayan Ridge",
+    "reviewerName": "Rhea Chatterjee",
+    "rating": 5,
+    "title": "Kanchenjunga glow & morning scones",
+    "comment": "Clear 5:30 AM sky at Tiger Hill and warm tea at Glenary's made the early wake-up totally worth it.",
+    "date": "2026-11-20"
+  }
+]
